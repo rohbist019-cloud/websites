@@ -1,0 +1,338 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Dami-Bite</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-utensils"></i>
+                Dami-Bite
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="menu.html" class="nav-link active">Menu</a></li>
+                <li class="nav-item"><a href="order.html" class="nav-link">Order</a></li>
+                <li class="nav-item"><a href="location.html" class="nav-link">Location</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Hero -->
+    <section class="menu-hero">
+        <div class="container">
+            <h1 class="menu-title">Our Menu</h1>
+            <p class="menu-subtitle">Veg Meals | Non-Veg Meals | Drink Items | Hookah</p>
+        </div>
+    </section>
+
+    <!-- Menu Filter -->
+    <section class="menu-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="veg">Veg <i class="fas fa-leaf"></i></button>
+                <button class="filter-btn" data-filter="nonveg">Non-Veg <i class="fas fa-drumstick-bite"></i></button>
+                <button class="filter-btn" data-filter="drinkitems">Drinks <i class="fas fa-coffee"></i></button>
+                <button class="filter-btn" data-filter="hukkaitems">Hookah <i class="fas fa-smoking"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Items -->
+    <section class="menu-items">
+        <div class="container">
+            <div class="menu-grid" id="menuGrid">
+                <!-- ====================================== -->
+                <!-- VEG ITEMS -->
+                <!-- ====================================== -->
+                <div class="menu-card veg" data-category="veg">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=400&h=300&fit=crop" alt="Veg Burger" onerror="this.src='https://via.placeholder.com/400x300/22c55e/ffffff?text=Veg+Burger'">
+                        <div class="menu-overlay">
+                            <span class="price-tag">₹100/250</span>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Veg Burger</h3>
+                        <p>Juicy veg patty with fresh veggies & sauce</p>
+                        <a href="order.html" class="menu-btn">Order Now</a>
+                    </div>
+                </div>
+
+                <div class="menu-card veg" data-category="veg">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1684064266383-270e43b8e847?w=400&h=300&fit=crop" alt="Dal Rice" onerror="this.src='https://via.placeholder.com/400x300/22c55e/ffffff?text=Dal+Rice'">
+                        <div class="menu-overlay">
+                            <span class="price-tag">₹100</span>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Dal Rice + Sabji</h3>
+                        <p>Perfectly cooked dal tadka with rice & sabji</p>
+                        <a href="order.html" class="menu-btn">Order Now</a>
+                    </div>
+                </div>
+
+                <div class="menu-card veg" data-category="veg">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1603048297194-8f7d9e7f8e7d?w=400&h=300&fit=crop" alt="Veg Chowmein" onerror="this.src='https://via.placeholder.com/400x300/22c55e/ffffff?text=Veg+Chowmein'">
+                        <div class="menu-overlay">
+                            <span class="price-tag">₹150</span>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Veg Chowmein</h3>
+                        <p>Stir-fried noodles with fresh vegetables</p>
+                        <a href="order.html" class="menu-btn">Order Now</a>
+                    </div>
+                </div>
+
+                <div class="menu-card veg" data-category="veg">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1579586140626-0a95f18da52f?w=400&h=300&fit=crop" alt="Veg Momos" onerror="this.src='https://via.placeholder.com/400x300/22c55e/ffffff?text=Veg+Momos'">
+                        <div class="menu-overlay">
+                            <span class="price-tag">₹120</span>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Veg Momos (8 pcs)</h3>
+                        <p>Steamed momos filled with fresh vegetables</p>
+                        <a href="order.html" class="menu-btn">Order Now</a>
+                    </div>
+                </div>
+
+                <!-- ====================================== -->
+                <!-- NON-VEG ITEMS -->
+                <!-- ====================================== -->
+                <div class="menu-card nonveg" data-category="nonveg">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&h=300&fit=crop" alt="Chicken Masala" onerror="this.src='https://via.placeholder.com/400x300/ef4444/ffffff?text=Chicken+Masala'">
+                        <div class="menu-overlay">
+                            <span class="price-tag">₹250</span>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Chicken Masala</h3>
+                        <p>Spicy chicken curry with aromatic spices</p>
+                        <a href="order.html" class="menu-btn">Order Now</a>
+                    </div>
+                </div>
+
+                <div class="menu-card nonveg" data-category="nonveg">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1579280222294-1e9d3b8f65d3?w=400&h=300&fit=crop" alt="Chicken Fried Rice" onerror="this.src='https://via.placeholder.com/400x300/ef4444/ffffff?text=Chicken+Rice'">
+                        <div class="menu-overlay">
+                            <span class="price-tag">₹250/500</span>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Chicken Fried Rice</h3>
+                        <p>Chicken gravy with aromatic basmati rice</p>
+                        <a href="order.html" class="menu-btn">Order Now</a>
+                    </div>
+                </div>
+
+                <div class="menu-card nonveg" data-category="nonveg">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc353d2e5?w=400&h=300&fit=crop" alt="Chicken Pizza" onerror="this.src='https://via.placeholder.com/400x300/ef4444/ffffff?text=Chicken+Pizza'">
+                        <div class="menu-overlay">
+                            <span class="price-tag">₹350</span>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Chicken Pizza (Med)</h3>
+                        <p>Chicken tikka pizza with cheese & veggies</p>
+                        <a href="order.html" class="menu-btn">Order Now</a>
+                    </div>
+                </div>
+
+                <div class="menu-card nonveg" data-category="nonveg">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1615484473438-beebee18b6eb?w=400&h=300&fit=crop" alt="Chicken Momos" onerror="this.src='https://via.placeholder.com/400x300/ef4444/ffffff?text=Chicken+Momos'">
+                        <div class="menu-overlay">
+                            <span class="price-tag">₹150</span>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Chicken Momos (8 pcs)</h3>
+                        <p>Steamed momos stuffed with minced chicken</p>
+                        <a href="order.html" class="menu-btn">Order Now</a>
+                    </div>
+                </div>
+
+                <!-- ====================================== -->
+                <!-- DRINK ITEMS (NEW CATEGORY) -->
+                <!-- ====================================== -->
+                <div class="menu-card drinkitems" data-category="drinkitems">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1572497929215-6e4fc0381a4d?w=400&h=300&fit=crop" alt="Cold Drink" onerror="this.src='https://via.placeholder.com/400x300/3b82f6/ffffff?text=Cold+Drink'">
+                        <div class="menu-overlay">
+                            <span class="price-tag">₹120</span>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Cold Drink (500ml)</h3>
+                        <p>Coke/Pepsi/Mirinda/Sprite/Chaze</p>
+                        <a href="order.html" class="menu-btn">Order Now</a>
+                    </div>
+                </div>
+
+                <div class="menu-card drinkitems" data-category="drinkitems">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1512568400610-3f3f73fcde96?w=400&h=300&fit=crop" alt="Lassi" onerror="this.src='https://via.placeholder.com/400x300/3b82f6/ffffff?text=Lassi'">
+                        <div class="menu-overlay">
+                            <span class="price-tag">₹70</span>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3 >Sweet Lessi </h3>
+                        <p>Creamy yogurt drink with cardamom</p>
+                        <a href="order.html" class="menu-btn">Order Now</a>
+                    </div>
+                </div>
+
+                <div class="menu-card drinkitems" data-category="drinkitems">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1625854364719-9c2641e70875?w=400&h=300&fit=crop" alt="Milkshake" onerror="this.src='https://via.placeholder.com/400x300/3b82f6/ffffff?text=Milkshake'">
+                        <div class="menu-overlay">
+                            <span class="price-tag">₹180</span>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Chocolate Shake</h3>
+                        <p>Thick & creamy chocolate milkshake</p>
+                        <a href="order.html" class="menu-btn">Order Now</a>
+                    </div>
+                </div>
+
+                <div class="menu-card drinkitems" data-category="drinkitems">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=300&fit=crop" alt="Fresh Juice" onerror="this.src='https://via.placeholder.com/400x300/3b82f6/ffffff?text=Fresh+Juice'">
+                        <div class="menu-overlay">
+                            <span class="price-tag">₹170/750ml </span>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Fresh Juice</h3>
+                        <p>Orange/Mango/Pomegranate (Fresh)</p>
+                        <a href="order.html" class="menu-btn">Order Now</a>
+                    </div>
+                </div>
+
+                <!-- ====================================== -->
+                <!-- HUKKA ITEMS (NEW CATEGORY) -->
+                <!-- ====================================== -->
+                <div class="menu-card hukkaitems" data-category="hukkaitems">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1588880365064-678e7480eece?w=400&h=300&fit=crop" alt="Hookah Classic" onerror="this.src='https://via.placeholder.com/400x300/f59e0b/ffffff?text=Hookah+Classic'">
+                        <div class="menu-overlay">
+                            <span class="price-tag">₹400/1hr</span>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Classic Hookah</h3>
+                        <p>Classic mint/mango flavor (1 hour)</p>
+                        <a href="order.html" class="menu-btn">Order Now</a>
+                    </div>
+                </div>
+
+                <div class="menu-card hukkaitems" data-category="hukkaitems">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&h=300&fit=crop" alt="Premium Hookah" onerror="this.src='https://via.placeholder.com/400x300/f59e0b/ffffff?text=Premium+Hookah'">
+                        <div class="menu-overlay">
+                            <span class="price-tag"> ₹550/1hr</span>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Premium Hookah</h3>
+                        <p>Al Fakher flavors (1 hour session)</p>
+                        <a href="order.html" class="menu-btn">Order Now</a>
+                    </div>
+                </div>
+
+                <div class="menu-card hukkaitems" data-category="hukkaitems">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1576091160399-1d65c2794bab?w=400&h=300&fit=crop" alt="Hookah Combo" onerror="this.src='https://via.placeholder.com/400x300/f59e0b/ffffff?text=Hookah+Combo'">
+                        <div class="menu-overlay">
+                            <span class="price-tag"> ₹1000/2hr</span>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Hookah Combo</h3>
+                        <p>Hookah + Snack + Drink (2 hours)</p>
+                        <a href="order.html" class="menu-btn">Order Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Order Button -->
+    <a href="order.html" class="floating-order-btn">
+        <i class="fas fa-shopping-cart"></i>
+        <span>Order Now</span>
+    </a>
+
+    <!-- COMPLETE FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Dami-Bite</h3>
+                    <p>Center of affordable food & hookah. High-quality meals at unbeatable prices.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="order.html">Order Online</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> +977 9813260517</p>
+                    <p><i class="fas fa-envelope"></i> furrfurr331@gmail.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Mahendranagar,Kanchanpur</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Dami-Bite. All rights reserved. | </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LOADING SCREEN -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">DAMI-BITE</div>
+            <div class="loader-bar"></div>
+            <span class="loader-text">Loading Menu...</span>
+        </div>        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

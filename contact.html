@@ -1,0 +1,193 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - NeoBite</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">NEOBITE</div>
+            <div class="loader-bar"></div>
+            <span class="loader-text">Connecting...</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-utensils"></i>
+                NeoBite
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="menu.html" class="nav-link">Menu</a></li>
+                <li class="nav-item"><a href="order.html" class="nav-link">Order</a></li>
+                <li class="nav-item"><a href="location.html" class="nav-link">Location</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Hero -->
+    <section class="about-hero">
+        <div class="container">
+            <h1 class="about-title">Get In Touch</h1>
+            <p class="about-subtitle">Have questions? We're here to help!</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="about-grid">
+                <!-- Contact Form -->
+                <div>
+                    <h2 style="font-family: 'Orbitron', monospace; font-size: 2.5rem; margin-bottom: 2rem; background: linear-gradient(45deg, var(--neon-blue), var(--neon-purple)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Send Message</h2>
+                    <form id="contactForm" class="order-form">
+                        <div class="form-group">
+                            <label><i class="fas fa-user"></i> Full Name</label>
+                            <input type="text" id="contactName" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-envelope"></i> Email</label>
+                            <input type="email" id="contactEmail" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-phone"></i> Phone (Optional)</label>
+                            <input type="tel" id="contactPhone">
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-message"></i> Message</label>
+                            <textarea id="contactMessage" rows="6" required placeholder="Tell us about your query..."></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                            <div class="btn-glow"></div>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div style="background: rgba(255,255,255,0.05); backdrop-filter: blur(20px); border: 1px solid rgba(255,255,255,0.2); border-radius: 25px; padding: 3rem;">
+                    <h2 style="font-family: 'Orbitron', monospace; font-size: 2.5rem; margin-bottom: 2rem; background: linear-gradient(45deg, var(--neon-blue), var(--neon-purple)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; text-align: center;">Contact Details</h2>
+                    
+                    <div style="display: grid; gap: 2rem; margin-bottom: 2rem;">
+                        <div style="display: flex; align-items: center; gap: 1rem; padding: 1.5rem; background: rgba(255,255,255,0.05); border-radius: 15px; border: 1px solid rgba(255,255,255,0.1);">
+                            <div style="width: 60px; height: 60px; background: linear-gradient(45deg, var(--neon-blue), var(--neon-purple)); border-radius: 15px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: white;">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 style="color: var(--neon-blue); margin-bottom: 0.5rem;">Call Us</h4>
+                                <p style="margin: 0; font-size: 1.1rem;">+91 98765 43210</p>
+                                <p style="margin: 0; color: var(--text-secondary);">10 AM - 11 PM Daily</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; align-items: center; gap: 1rem; padding: 1.5rem; background: rgba(255,255,255,0.05); border-radius: 15px; border: 1px solid rgba(255,255,255,0.1);">
+                            <div style="width: 60px; height: 60px; background: linear-gradient(45deg, var(--neon-blue), var(--neon-purple)); border-radius: 15px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: white;">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 style="color: var(--neon-blue); margin-bottom: 0.5rem;">Email</h4>
+                                <p style="margin: 0; font-size: 1.1rem;">hello@neobite.com</p>
+                                <p style="margin: 0; color: var(--text-secondary);">Reply within 24 hrs</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; align-items: center; gap: 1rem; padding: 1.5rem; background: rgba(255,255,255,0.05); border-radius: 15px; border: 1px solid rgba(255,255,255,0.1);">
+                            <div style="width: 60px; height: 60px; background: linear-gradient(45deg, var(--neon-blue), var(--neon-purple)); border-radius: 15px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: white;">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <h4 style="color: var(--neon-blue); margin-bottom: 0.5rem;">WhatsApp</h4>
+                                <p style="margin: 0; font-size: 1.1rem;">+91 98765 43210</p>
+                                <p style="margin: 0; color: var(--text-secondary);">Instant Support</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; align-items: center; gap: 1rem; padding: 1.5rem; background: rgba(255,255,255,0.05); border-radius: 15px; border: 1px solid rgba(255,255,255,0.1);">
+                            <div style="width: 60px; height: 60px; background: linear-gradient(45deg, var(--neon-blue), var(--neon-purple)); border-radius: 15px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: white;">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4 style="color: var(--neon-blue); margin-bottom: 0.5rem;">Visit Us</h4>
+                                <p style="margin: 0; font-size: 1.1rem;">Tech Park, Whitefield</p>
+                                <p style="margin: 0; color: var(--text-secondary);">Bangalore - 560066</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div style="text-align: center; margin-top: 2rem;">
+                        <h4 style="color: var(--neon-blue); margin-bottom: 1.5rem;">Follow Us</h4>
+                        <div class="social-links" style="justify-content: center;">
+                            <a href="#" style="margin: 0 0.5rem;"><i class="fab fa-instagram" style="font-size: 1.5rem;"></i></a>
+                            <a href="#" style="margin: 0 0.5rem;"><i class="fab fa-facebook" style="font-size: 1.5rem;"></i></a>
+                            <a href="#" style="margin: 0 0.5rem;"><i class="fab fa-twitter" style="font-size: 1.5rem;"></i></a>
+                            <a href="#" style="margin: 0 0.5rem;"><i class="fab fa-whatsapp" style="font-size: 1.5rem;"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Order Button -->
+    <a href="order.html" class="floating-order-btn">
+        <i class="fas fa-shopping-cart"></i>
+        <span>Order Now</span>
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>NeoBite</h3>
+                    <p>Future of affordable food. High-quality meals at unbeatable prices.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="order.html">Order Online</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-envelope"></i> hello@neobite.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Tech Park, Bangalore</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 NeoBite. All rights reserved. | Future Food Technology</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

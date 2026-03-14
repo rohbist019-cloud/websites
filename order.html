@@ -1,0 +1,519 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Online - Dami-Bite</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-utensils"></i>
+                Dami-Bite
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="menu.html" class="nav-link">Menu</a></li>
+                <li class="nav-item"><a href="order.html" class="nav-link active">Order</a></li>
+                <li class="nav-item"><a href="location.html" class="nav-link">Location</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Order Hero -->
+    <section class="order-hero">
+        <div class="container">
+            <h1 class="order-title">Order Online</h1>
+            <p class="order-subtitle">Add multiple items • Live cart • Fast delivery</p>
+        </div>
+    </section>
+
+    <!-- Order Form -->
+    <section class="order-form-section">
+        <div class="container">
+            <div class="order-card">
+                <!-- Customer Info -->
+                <div class="customer-info">
+                    <h2><i class="fas fa-user"></i> Customer Details</h2>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label><i class="fas fa-user"></i> Full Name</label>
+                            <input type="text" id="customerName" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-phone"></i> Phone Number</label>
+                            <input type="tel" id="phoneNumber" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-truck"></i> Delivery Type</label>
+                        <select id="deliveryType" required>
+                            <option value="pickup">Pickup (Free)</option>
+                            <option value="delivery">Delivery (₹50)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Add Item Section -->
+                <div class="add-item-section">
+                    <h2><i class="fas fa-plus-circle"></i> Add Items</h2>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label><i class="fas fa-utensils"></i> Select Item</label>
+                            <select id="foodItem" required>
+                                <option value="">Choose item...</option>
+                                <!-- VEG MEALS -->
+                                <optgroup label="🌱 Veg Meals">
+                                    <option data-price="200">Roti Tarkari - ₹200</option>
+                                    <option data-price="150">Dal Rice - ₹150</option>
+                                    <option data-price="150">Veg Noodles - ₹150</option>
+                                    <option data-price="100">Veg Momos - ₹100</option>
+                                    <option data-price="100">Veg Burger - ₹100</option>
+                                    <option data-price="120">Veg Cheese Burger - ₹120</option>
+                                    <option data-price="90">Veg Sandwich - ₹90</option>
+                                    <option data-price="110">Veg Sandwich Cheese - ₹110</option>
+                                    <option data-price="80">French Fries - ₹80</option>
+                                    <option data-price="100">Aalu Chilly - ₹100</option>
+                                    <option data-price="120">Mushroom Chilly - ₹120</option>
+                                    <option data-price="120">Paneer Pakoda - ₹120</option>
+                                    <option data-price="150">Paneer Chilly - ₹150</option>
+                                    <option data-price="80">Veg Pakoda - ₹80</option>
+                                    <option data-price="70">Veg Soup - ₹70</option>
+                                </optgroup>
+                                <!-- NON-VEG MEALS -->
+                                <optgroup label="🍗 Non-Veg Meals">
+                                    <option data-price="250">Chicken Thali - ₹250</option>
+                                    <option data-price="220">Buff Thali - ₹220</option>
+                                    <option data-price="180">Chicken Burger - ₹180</option>
+                                    <option data-price="200">Chicken Cheese Burger - ₹200</option>
+                                    <option data-price="250">Double Chicken Burger - ₹250</option>
+                                    <option data-price="150">Chicken Sandwich - ₹150</option>
+                                    <option data-price="170">Chicken Sandwich Cheese - ₹170</option>
+                                    <option data-price="200">Chicken Chilly - ₹200</option>
+                                    <option data-price="190">Buff Chilly - ₹190</option>
+                                    <option data-price="220">Buffalo Wings - ₹220</option>
+                                    <option data-price="250">Crispy Fried Chicken - ₹250</option>
+                                    <option data-price="300">Chicken Pizza - ₹300</option>
+                                </optgroup>
+                                <!-- DRINKS -->
+                                <optgroup label="🥤 Drinks">
+                                    <option data-price="60">Mineral Water - ₹60</option>
+                                    <option data-price="80">Tea - ₹80</option>
+                                    <option data-price="100">Milk Tea - ₹100</option>
+                                    <option data-price="150">Coca Cola - ₹150</option>
+                                    <option data-price="150">Pepsi - ₹150</option>
+                                    <option data-price="250">Sweet Lassi - ₹250</option>
+                                    <option data-price="300">Orange Juice - ₹300</option>
+                                    <option data-price="350">Mint Mojito - ₹350</option>
+                                    <option data-price="700">Local Beer - ₹700</option>
+                                    <option data-price="600">Rum (60ml) - ₹600</option>
+                                </optgroup>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-sort-numeric-up"></i> Quantity</label>
+                            <div class="quantity-controls">
+                                <button type="button" class="qty-btn" id="qtyMinus">-</button>
+                                <input type="number" id="itemQuantity" value="1" min="1" max="20">
+                                <button type="button" class="qty-btn" id="qtyPlus">+</button>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" id="addToCart" class="submit-btn add-to-cart-btn">
+                        <i class="fas fa-plus"></i> Add to Cart
+                    </button>
+                </div>
+
+                <!-- Cart Items -->
+                <div id="cartItems" class="cart-items">
+                    <h2><i class="fas fa-shopping-basket"></i> Your Cart <span id="cartCount">(0 items)</span></h2>
+                    <div id="cartList"></div>
+                </div>
+
+                <!-- Order Total -->
+                <div class="order-total">
+                    <div class="total-row">
+                        <span>Items Total:</span>
+                        <span id="itemTotal">₹0</span>
+                    </div>
+                    <div class="total-row delivery-fee">
+                        <span>Delivery Fee:</span>
+                        <span id="deliveryFee">₹0</span>
+                    </div>
+                    <div class="total-row grand-total">
+                        <span><strong>Grand Total:</strong></span>
+                        <span id="grandTotal"><strong>₹0</strong></span>
+                    </div>
+                </div>
+
+                <button type="submit" id="placeOrderBtn" class="submit-btn" disabled>
+                    <i class="fas fa-shopping-cart"></i> Place Order (₹0)
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Confirmation Modal -->
+    <div id="confirmationModal" class="modal">
+        <div class="modal-content">
+            <i class="fas fa-check-circle success-icon"></i>
+            <h2>Order Placed Successfully!</h2>
+            <p id="confirmationMessage"></p>
+            <div class="order-details" id="orderSummary"></div>
+            <button class="modal-btn" onclick="closeModal()">Order More</button>
+            <a href="index.html" class="modal-btn btn-secondary">Go Home</a>
+        </div>
+    </div>
+
+    <!-- Floating Cart Button -->
+    <a href="#cartItems" class="floating-order-btn active" id="floatingCart">
+        <i class="fas fa-shopping-cart"></i>
+        <span>Cart (<span id="floatingCartCount">0</span>)</span>
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Dami-Bite</h3>
+                    <p>Future of affordable food. High-quality meals at unbeatable prices.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="order.html">Order Online</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="location.html">Location</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> +977 9813260517</p>
+                    <p><i class="fas fa-envelope"></i> furrfurr331@gmail.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Mahendranagar, Kanchanpur, Nepal</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Dami-Bite. All rights reserved. | Future Food Technology</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // MULTI-ITEM CART SYSTEM
+        let cart = [];
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            initMultiOrderSystem();
+        });
+
+        function initMultiOrderSystem() {
+            const foodItem = document.getElementById('foodItem');
+            const itemQuantity = document.getElementById('itemQuantity');
+            const addToCartBtn = document.getElementById('addToCart');
+            const qtyMinus = document.getElementById('qtyMinus');
+            const qtyPlus = document.getElementById('qtyPlus');
+            const deliveryType = document.getElementById('deliveryType');
+            const placeOrderBtn = document.getElementById('placeOrderBtn');
+
+            // Quantity controls
+            qtyMinus.addEventListener('click', () => {
+                let qty = parseInt(itemQuantity.value);
+                if (qty > 1) itemQuantity.value = qty - 1;
+            });
+
+            qtyPlus.addEventListener('click', () => {
+                let qty = parseInt(itemQuantity.value);
+                if (qty < 20) itemQuantity.value = qty + 1;
+            });
+
+            // Add to cart
+            addToCartBtn.addEventListener('click', () => {
+                const selectedItem = foodItem.options[foodItem.selectedIndex];
+                const itemName = selectedItem.text;
+                const price = parseInt(selectedItem.dataset.price);
+                const qty = parseInt(itemQuantity.value);
+
+                if (!itemName || itemName === 'Choose item...') {
+                    alert('Please select an item first!');
+                    return;
+                }
+
+                // Check if item exists in cart
+                const existingItem = cart.find(item => item.name === itemName);
+                if (existingItem) {
+                    existingItem.quantity += qty;
+                } else {
+                    cart.push({
+                        name: itemName,
+                        price: price,
+                        quantity: qty
+                    });
+                }
+
+                // Reset form
+                foodItem.selectedIndex = 0;
+                itemQuantity.value = 1;
+
+                // Update cart display
+                renderCart();
+                updateTotals();
+            });
+
+            // Delivery change
+            deliveryType.addEventListener('change', updateTotals);
+
+            // Place order
+            placeOrderBtn.addEventListener('click', placeOrder);
+        }
+
+        function renderCart() {
+            const cartList = document.getElementById('cartList');
+            const cartCount = document.getElementById('cartCount');
+            const floatingCartCount = document.getElementById('floatingCartCount');
+
+            if (cart.length === 0) {
+                cartList.innerHTML = '<p style="text-align: center; color: var(--text-secondary);">Your cart is empty. Add items above! 🛒</p>';
+                document.getElementById('placeOrderBtn').disabled = true;
+                return;
+            }
+
+            let cartHTML = '';
+            cart.forEach((item, index) => {
+                const itemTotal = item.price * item.quantity;
+                cartHTML += `
+                    <div class="cart-item">
+                        <div class="cart-item-info">
+                            <h4>${item.name}</h4>
+                            <p>₹${item.price} × ${item.quantity} = ₹${itemTotal}</p>
+                        </div>
+                        <div class="cart-item-controls">
+                            <button onclick="updateCartQuantity(${index}, -1)" class="qty-btn small">-</button>
+                            <span>${item.quantity}</span>
+                            <button onclick="updateCartQuantity(${index}, 1)" class="qty-btn small">+</button>
+                            <button onclick="removeFromCart(${index})" class="remove-btn">
+                                <i class="fas fa-trash"></i>
+                            </button>
+                        </div>
+                    </div>
+                `;
+            });
+
+            cartList.innerHTML = cartHTML;
+            cartCount.textContent = `(${cart.length} items)`;
+            floatingCartCount.textContent = cart.length;
+            document.getElementById('placeOrderBtn').disabled = false;
+        }
+
+        function updateCartQuantity(index, change) {
+            cart[index].quantity += change;
+            if (cart[index].quantity <= 0) {
+                cart.splice(index, 1);
+            }
+            renderCart();
+            updateTotals();
+        }
+
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            renderCart();
+            updateTotals();
+        }
+
+        function updateTotals() {
+            const itemTotalEl = document.getElementById('itemTotal');
+            const deliveryFeeEl = document.getElementById('deliveryFee');
+            const grandTotalEl = document.getElementById('grandTotal');
+            const placeOrderBtn = document.getElementById('placeOrderBtn');
+            const deliveryType = document.getElementById('deliveryType').value;
+
+            let itemsTotal = 0;
+            cart.forEach(item => {
+                itemsTotal += item.price * item.quantity;
+            });
+
+            const deliveryFee = deliveryType === 'delivery' ? 50 : 0;
+            const grandTotal = itemsTotal + deliveryFee;
+
+            itemTotalEl.textContent = `₹${itemsTotal}`;
+            deliveryFeeEl.textContent = `₹${deliveryFee}`;
+            grandTotalEl.innerHTML = `<strong>₹${grandTotal}</strong>`;
+            placeOrderBtn.textContent = `Place Order (₹${grandTotal})`;
+            placeOrderBtn.disabled = cart.length === 0;
+        }
+
+        function placeOrder() {
+            if (cart.length === 0) return;
+
+            const name = document.getElementById('customerName').value;
+            const phone = document.getElementById('phoneNumber').value;
+            const delivery = document.getElementById('deliveryType').value;
+
+            if (!name || !phone) {
+                alert('Please fill customer details!');
+                return;
+            }
+
+            // Show confirmation
+            const confirmationMessage = document.getElementById('confirmationMessage');
+            const orderSummary = document.getElementById('orderSummary');
+            
+            let itemsList = cart.map(item => `${item.quantity}x ${item.name} (₹${item.price * item.quantity})`).join('<br>');
+            const itemsTotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            const deliveryFee = delivery === 'delivery' ? 50 : 0;
+            const grandTotal = itemsTotal + deliveryFee;
+
+            confirmationMessage.textContent = `Thank you ${name}! Your order is confirmed.`;
+            orderSummary.innerHTML = `
+                <div style="margin-bottom: 1rem;">
+                    <strong>📞 ${name}</strong><br>
+                    <strong>📱 ${phone}</strong><br>
+                    <strong>🚚 ${delivery === 'delivery' ? 'Delivery' : 'Pickup'}</strong>
+                </div>
+                <div style="background: rgba(255,255,255,0.1); padding: 1rem; border-radius: 10px; border: 1px solid rgba(255,255,255,0.2);">
+                    <strong>Items:</strong><br>${itemsList}<br><br>
+                    <strong>Items Total: ₹${itemsTotal}</strong><br>
+                    <strong>Delivery: ₹${deliveryFee}</strong><br>
+                    <strong style="color: var(--neon-blue);">Grand Total: ₹${grandTotal}</strong><br>
+                    <small>Order #${Math.floor(Math.random() * 10000)} | Est. time: 20-30 mins                    </small>
+                </div>
+            `;
+
+            document.getElementById('confirmationModal').classList.add('active');
+            
+            // Reset form
+            cart = [];
+            document.getElementById('customerName').value = '';
+            document.getElementById('phoneNumber').value = '';
+            document.getElementById('deliveryType').value = 'pickup';
+            renderCart();
+            updateTotals();
+        }
+
+        // Global functions for HTML onclick
+        function closeModal() {
+            document.getElementById('confirmationModal').classList.remove('active');
+        }
+    </script>
+
+    <style>
+        /* MULTI-ITEM CART STYLES */
+        .customer-info, .add-item-section, .cart-items {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: rgba(255,255,255,0.05);
+            border-radius: 15px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .customer-info h2, .add-item-section h2, .cart-items h2 {
+            color: var(--neon-blue);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem;
+            background: rgba(255,255,255,0.05);
+            border-radius: 10px;
+            margin-bottom: 1rem;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .cart-item-info h4 {
+            margin: 0 0 0.5rem 0;
+            color: var(--neon-blue);
+        }
+
+        .cart-item-info p {
+            margin: 0;
+            color: var(--accent-green);
+            font-weight: 600;
+        }
+
+        .cart-item-controls {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .qty-btn.small {
+            width: 30px;
+            height: 30px;
+            font-size: 1rem;
+            padding: 0;
+        }
+
+        .remove-btn {
+            background: #ef4444;
+            border: none;
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+
+        .remove-btn:hover {
+            background: #dc2626;
+            transform: scale(1.1);
+        }
+
+        .add-to-cart-btn {
+            background: linear-gradient(45deg, var(--accent-green), var(--neon-blue)) !important;
+        }
+
+        #cartItems {
+            max-height: 400px;
+            overflow-y: auto;
+        }
+
+        @media (max-width: 768px) {
+            .cart-item {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1rem;
+            }
+            
+            .cart-item-controls {
+                width: 100%;
+                justify-content: space-between;
+            }
+        }
+    </style>
+
+    <script src="script.js"></script>
+</body>
+</html>
